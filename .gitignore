@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dataset (large) and cached features
+data/ravdess/*
+!data/ravdess/.gitkeep
+data/processed/
+*.zip
+
+# Temporary audio and training checkpoints
+tmp/
+temp/
+uploads/
+*.tmp
+checkpoints/
+*.ckpt
+*.weights.h5
+
+# Secrets and OS/editor files
+.env
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
