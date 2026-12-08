@@ -164,4 +164,4 @@ More datasets (TESS, EMO-DB, CREMA-D), data augmentation, pre-trained audio mode
 
 ## Author
 
-*Your name* - CodeAlpha Machine Learning Intern
+*Syed Sherjil shah * - CodeAlpha Machine Learning Intern
